@@ -1,0 +1,28 @@
+name: coordgeom
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # harmonization: array I/O, filtering/resampling checks, metadata tables
+  - numpy
+  - scipy
+  - pandas
+  - h5py          # reading v7.3 .mat source files if a step must be re-run from source
+  - mne-base      # filter/resample reference implementations, channel montages
+  # analysis (prereg steps 1-8 + exploratory meta-analysis)
+  - scikit-learn  # LinearSVC, StratifiedKFold
+  - pingouin      # JZS Bayes factor (BF10) for paired t-tests
+  - statsmodels   # Holm correction, meta-analysis helpers
+  - joblib
+  - tqdm
+  # plotting / notebooks
+  - matplotlib
+  - ipykernel
+  # R: all statistics downstream of the neural RDMs (prereg steps 2-8 + meta-analysis)
+  - r-base=4.4
+  - r-rcppcnpy     # read .npy RDMs written by the Python decoding step
+  - r-metafor      # REML + Knapp-Hartung (HKSJ) random-effects meta-analysis
+  - r-bayesfactor  # JZS Bayesian paired t-test (BF10)
+  - r-future.apply # parallel permutations
+  - r-data.table
+  - r-ggplot2

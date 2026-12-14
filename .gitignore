@@ -1,0 +1,33 @@
+# Data (large; public sources, redistributed separately)
+data/
+
+# Analysis outputs
+results/
+derivatives/
+figures/
+*.npy
+*.npz
+*.mat
+*.pkl
+
+# OS / editor
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+
+# Internal planning docs (kept local)
+DECISIONS.md
+2d_spatial_rep_prereg.md
