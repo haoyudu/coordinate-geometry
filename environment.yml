@@ -18,6 +18,7 @@ dependencies:
   # plotting / notebooks
   - matplotlib
   - ipykernel
+  - marimo
   # R: all statistics downstream of the neural RDMs (prereg steps 2-8 + meta-analysis)
   - r-base=4.4
   - r-rcppcnpy     # read .npy RDMs written by the Python decoding step
@@ -26,3 +27,5 @@ dependencies:
   - r-future.apply # parallel permutations
   - r-data.table
   - r-ggplot2
+  - r-knitr        # Quarto (.qmd) rendering of the R analyses; Quarto CLI itself is installed separately
+  - r-rmarkdown

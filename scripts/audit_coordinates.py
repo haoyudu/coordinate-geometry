@@ -87,7 +87,8 @@ def audit(data: Path) -> bool:
         check(all(p == set(lab) for p in present), f"all {len(subs)} subjects use exactly the CSV labels")
 
         if fn is None:
-            print("    [SKIP] no independent source for the label->location mapping (see D-005)")
+            print("    [SKIP] labels assigned during harmonization; coordinates verified against the paper "
+                  "and label<->coordinate link confirmed by the harmonizer (DECISIONS.md D-008)")
             continue
         ex, ey = fn(lab)
         err = np.max(np.hypot(df.x_deg - ex, df.y_deg - ey))

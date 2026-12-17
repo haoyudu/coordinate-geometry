@@ -25,9 +25,18 @@ figures/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+__marimo__/
 *.egg-info/
 .venv/
 
 # Internal planning docs (kept local)
 DECISIONS.md
 2d_spatial_rep_prereg.md
+
+# R statistics pipeline (superseded by analysis/python; kept local for now)
+analysis/R/
+analysis/*.qmd
+analysis/_quarto.yml
+analysis/render_all.sh
+analysis/.quarto/
+analysis/.gitignore
