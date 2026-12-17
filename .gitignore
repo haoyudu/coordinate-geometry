@@ -1,8 +1,11 @@
 # Data (large; public sources, redistributed separately)
 data/
 
-# Analysis outputs
-results/
+# Analysis outputs (except the rendered Python reports)
+results/*
+!results/py/
+results/py/*
+!results/py/reports/
 derivatives/
 figures/
 *.npy
